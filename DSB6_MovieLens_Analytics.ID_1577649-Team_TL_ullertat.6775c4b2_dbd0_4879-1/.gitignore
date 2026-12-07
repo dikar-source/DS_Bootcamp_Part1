@@ -1,0 +1,20 @@
+# Игнорируем всё
+*
+
+# Но разрешаем только папку src
+!src/
+
+# Разрешаем все файлы внутри src
+!src/*.py
+!src/*.ipynb
+!src/*.csv
+!src/*.md
+
+# Игнорируем виртуальное окружение внутри src
+src/venv/
+src/__pycache__/
+src/.pytest_cache/
+src/.ipynb_checkpoints/
+
+# Разрешаем сам .gitignore в корне
+!.gitignore
